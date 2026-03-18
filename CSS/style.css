@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import url(global.css);
+@import url(sections/header.css);
+@import url(sections/main.css);
+@import url(sections/footer.css);
+
+
+
+
+:root {
+
+    --roboto: "Roboto", sans-serif;
+
+    --primary-color: 19, 134, 23;
+    --secondary-color: 255, 255, 255;
+
+    --red-color: 189, 19, 19;
+    --orange-color: 238, 136, 21;
+    --yellow-color: 255, 204, 0;
+    --green-color: 6, 224, 127;
+
+    --headline-font-size: 42px;
+    --headline-font-weight: 700;
+
+    --subheadline-font-size: 22px;
+    --subheadline-font-weight: 400;
+
+    --body-font-size: 18px;
+}
